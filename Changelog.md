@@ -1,3 +1,10 @@
+# Update 2022-08-27
+
+- changed environment folder location to main directory
+- fixed debian package not containing environment folder
+
+-------------------------
+
 # Update 2022-08-26
 
 - fixed initial config
