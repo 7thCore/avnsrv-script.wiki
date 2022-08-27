@@ -26,7 +26,7 @@
 | `attach <server number>` | Attaches to the tmux session of the specified server. |
 | Backup managment: ||
 | `backup` | Backup files when server running. |
-| Game specific functions: ||
+| Steam managment: ||
 | `update` | Update the server, if the server is running it will save it, shut it down, update it and restart it. |
-
+| `verify` | Verifiy game server files, if the server is running it will save it, shut it down, verify it and restart it. |
 -------------------------
