@@ -21,12 +21,12 @@
 | `start <server number>` | Start the server. If the server number is not specified the function will start all servers. To ignore any errors run the command with `ignore` |
 | `stop <server number>` | Stop the server. If the server number is not specified the function will stop all servers. |
 | `restart <server number>` | Restart the server. If the server number is not specified the function will restart all servers. |
-| `save` | Issue the save command to the server. |
-| `sync` | Sync from tmpfs to hdd/ssd. |
+| `save` | Issue the save command to all active servers. |
+| `sync` | Sync from tmpfs to hdd/ssd for all active servers. |
 | `attach <server number>` | Attaches to the tmux session of the specified server. |
 | Backup managment: ||
-| `backup` | Backup files when server running. |
+| `backup` | Backup files for all active servers. |
 | Steam managment: ||
-| `update  <server number>` | Update the server, if the server is running it will save it, shut it down, update it and restart it. If the server number is not specified the function will update all servers. |
-| `verify  <server number>` | Verifiy game server files, if the server is running it will save it, shut it down, verify it and restart it. If the server number is not specified the function will verify all servers. |
+| `update <server number>` | Update the server, if the server is running it will save it, shut it down, update it and restart it. If the server number is not specified the function will update all servers. |
+| `verify <server number>` | Verifiy game server files, if the server is running it will save it, shut it down, verify it and restart it. If the server number is not specified the function will verify all servers. |
 -------------------------

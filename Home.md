@@ -1,6 +1,6 @@
 # AvnSrv Script
 
-Minecraft dedicated server script for the Linux operating system. Coded to take full advantage of Linux's systemd service management. Pre-built packages are available for Arch and Debian based distributions for easy installation.
+Avorion dedicated server script for the Linux operating system. Coded to take full advantage of Linux's systemd service management. Pre-built packages are available for Arch and Debian based distributions for easy installation.
 
 -------------------------
 
@@ -33,6 +33,8 @@ This script creates a new non-sudo enabled user. It installs systemd services fo
 [[Discord configuration]]
 
 [[Email configuration]]
+
+[[Environment file]]
 
 [[Changelog]]
 

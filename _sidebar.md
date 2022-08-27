@@ -22,6 +22,8 @@
 
 [[Email configuration]]
 
+[[Environment file]]
+
 [[Changelog]]
 
 [[License]]
