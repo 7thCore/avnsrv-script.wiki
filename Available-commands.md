@@ -27,6 +27,6 @@
 | Backup managment: ||
 | `backup` | Backup files when server running. |
 | Steam managment: ||
-| `update` | Update the server, if the server is running it will save it, shut it down, update it and restart it. |
-| `verify` | Verifiy game server files, if the server is running it will save it, shut it down, verify it and restart it. |
+| `update  <server number>` | Update the server, if the server is running it will save it, shut it down, update it and restart it. If the server number is not specified the function will update all servers. |
+| `verify  <server number>` | Verifiy game server files, if the server is running it will save it, shut it down, verify it and restart it. If the server number is not specified the function will verify all servers. |
 -------------------------
