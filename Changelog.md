@@ -1,5 +1,11 @@
 # Update 2022-08-28
 
+- fixed missiong steamclient.so by adding the required environment variable to the systemd services
+
+-------------------------
+
+# Update 2022-08-28
+
 - wiki update
 
 -------------------------
