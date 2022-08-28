@@ -24,6 +24,8 @@
 
 [[Environment file]]
 
+[[Timers]]
+
 [[Changelog]]
 
 [[License]]

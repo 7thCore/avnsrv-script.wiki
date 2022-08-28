@@ -36,6 +36,8 @@ This script creates a new non-sudo enabled user. It installs systemd services fo
 
 [[Environment file]]
 
+[[Timers]]
+
 [[Changelog]]
 
 [[License]]
