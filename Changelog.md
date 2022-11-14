@@ -1,3 +1,9 @@
+# Update 2022-11-14
+
+- Readme update
+
+-------------------------
+
 # Update 2022-08-28
 
 - fixed missiong steamclient.so by adding the required environment variable to the systemd services
