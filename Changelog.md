@@ -1,3 +1,11 @@
+# Update 2025-11-26
+
+- Fixed systemd service
+- added discord crash log sending
+- added systemd reset-failed argument to start function
+
+-------------------------
+
 # Update 2025-10-10
 
 - Changed style of script name and version in output
